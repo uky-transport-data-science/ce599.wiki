@@ -1,4 +1,5 @@
-# A place to store links and inspiration to get the gears turning on potential projects.  
+A place to store links and inspiration to get the gears turning on potential projects.  
+
 
 The folks at Data Science for Social Good (DSSG) run a summer fellowship program at University of Chicago.  They have some very cool and engaging projects: https://dssg.uchicago.edu/projects/
 
