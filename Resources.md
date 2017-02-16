@@ -1,0 +1,5 @@
+A collection of useful resources and tutorials:
+
+"This site is designed to offer an introduction to Python specifically tailored for social scientists and people doing applied data analysis – users with little or no serious programming experience who just want to get things done, and who have experience with programs like R and Stata but are anxious for something better."
+
+http://www.data-analysis-in-python.org/index.html
