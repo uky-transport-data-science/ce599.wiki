@@ -8,3 +8,7 @@ http://www.data-analysis-in-python.org/index.html
 Pandas cheat sheet: 
 
 https://www.dataquest.io/blog/images/cheat-sheets/pandas-cheat-sheet.pdf 
+
+Dask for parallel processing:
+
+https://jakevdp.github.io/blog/2015/08/14/out-of-core-dataframes-in-python/
